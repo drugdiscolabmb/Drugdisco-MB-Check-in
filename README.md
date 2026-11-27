@@ -108,6 +108,7 @@ The admin panel logs you out by itself after a while.
 - **Changing something:** edit the file, then in **GitHub Desktop** click **Commit to main** → **Push origin**. The site updates in about a minute.
 - **Preview a day theme:** add `?day=friday` (or `mon`, `tue`, …) to the address. Add `?fx=0` to turn animations off.
 - **Demo mode:** add `?demo` to the address to use fake data stored only in that browser. Demo PIN is `123456`.
+- **Maintainer:** [@karnt1997](https://github.com/karnt1997)
 - **Data:** check-ins are stored in Supabase. You can view and export them in **Table Editor** → `events`.
 
 > ⚠️ This repository is public. Never put passwords, PINs or the Supabase **secret** key in these files. Only the **publishable** key goes in `config.js`.
